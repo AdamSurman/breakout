@@ -1,0 +1,28 @@
+BREAKOUT game written with SDL2
+
+dependencies - sdl2 sdl2_ttf sdl2_image
+
+compile with make
+
+Start game - starts the game, use mouse to move the paddle
+	and rmb to launch the ball
+
+High scores - shows highscores
+
+Settings - I coldn't really think of any options to put here
+	so I put an option to reset highscores here
+
+Exit - exits the game
+
+
+After all the bricks in the level have been cleared
+the game progresses to the next level, increases the
+score by 100 and grants 1 additional life.
+
+There are 18 level layouts, levels 20 and up reuse
+level 19 layout.
+
+After running out of lives the game ends and if your score
+is more than the lowest score on the leaderboard you will be
+prompted to insert your name.
+
